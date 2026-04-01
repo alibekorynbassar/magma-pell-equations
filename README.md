@@ -9,5 +9,6 @@ Workflow:
 4. Compute minimal model
 5. Compute S-integral points
 6. Pull back to C
+
 Usage:
 load "magma_script.m";
